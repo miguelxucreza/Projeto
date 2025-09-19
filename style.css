@@ -1,0 +1,164 @@
+/* Resetando algumas margens e preenchimentos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Definindo a fonte e estilo do corpo da página */
+body {
+    background-color: #000000; /* Fundo preto */
+    color: #FFD700; /* Letras douradas */
+    font-family: 'Chakra Petch', sans-serif; /* Fonte futurista e elegante */
+    line-height: 1.6;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* Estilo do header, com avatar e texto */
+header {
+    padding: 50px 0;
+    background: #111; /* Um tom de preto mais suave */
+    border-bottom: 3px solid #FFD700; /* Borda dourada para destaque */
+}
+
+/* Avatar do usuário */
+header img {
+    border: 5px solid #FFD700; /* Borda dourada no avatar */
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.6); /* Sombra dourada suave */
+}
+
+/* Textos do header */
+header h1, header p {
+    color: #FFD700;
+    text-shadow: 2px 2px 10px rgba(255, 215, 0, 0.7); /* Sombra dourada nas letras */
+}
+
+/* Estilo dos badges das habilidades */
+.badge {
+    background-color: #333;
+    color: #FFD700;
+    border: 2px solid #FFD700;
+    margin: 5px;
+    padding: 5px 15px;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Estilo do título "Meus projetos" */
+h2 {
+    color: #FFD700;
+    margin-top: 50px;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 15px rgba(255, 215, 0, 0.5);
+}
+
+/* Cards dos projetos */
+.card {
+    background: #222; /* Fundo escuro para os cards */
+    color: #FFD700; /* Texto dourado */
+    border: 2px solid #333; /* Borda cinza escura */
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.6);
+    margin-bottom: 30px;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    border: 2px solid #FFD700; /* Borda dourada ao passar o mouse */
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.6); /* Sombra dourada ao passar o mouse */
+}
+
+/* Títulos e textos dentro do card */
+.card-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #FFD700;
+}
+
+.card-text {
+    font-size: 1rem;
+    color: #ccc; /* Um cinza claro para o texto do projeto */
+}
+
+.card-body {
+    padding: 20px;
+}
+
+/* Botões "Veja o projeto" */
+.btn-link {
+    color: #FFD700;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-link:hover {
+    color: #fff; /* Branco quando passar o mouse */
+    text-decoration: underline;
+}
+
+/* Estilo dos modais */
+.modal-content {
+    background-color: #111; /* Fundo escuro */
+    border: 2px solid #FFD700; /* Borda dourada */
+    color: #FFD700;
+}
+
+.modal-header h5 {
+    font-size: 1.5rem;
+    color: #FFD700;
+}
+
+.modal-footer a {
+    color: #FFD700;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.modal-footer a:hover {
+    color: #fff; /* Branco ao passar o mouse */
+    text-decoration: underline;
+}
+
+/* Rodapé */
+footer {
+    padding: 30px;
+    background: #111;
+    border-top: 3px solid #FFD700;
+    color: #FFD700;
+    text-align: center;
+}
+
+/* Adicionando efeito de brilho e gradiente no fundo */
+body::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.9));
+    z-index: -1;
+}
+
+/* Animando os textos para um efeito futurista */
+@keyframes glow {
+    0% {
+        text-shadow: 0 0 5px #FFD700, 0 0 10px #FFD700, 0 0 15px #FFD700, 0 0 20px #FFD700;
+    }
+    50% {
+        text-shadow: 0 0 10px #FFD700, 0 0 15px #FFD700, 0 0 20px #FFD700, 0 0 30px #FFD700;
+    }
+    100% {
+        text-shadow: 0 0 5px #FFD700, 0 0 10px #FFD700, 0 0 15px #FFD700, 0 0 20px #FFD700;
+    }
+}
+
+h1, h2, .card-title {
+    animation: glow 1.5s infinite alternate;
+}
